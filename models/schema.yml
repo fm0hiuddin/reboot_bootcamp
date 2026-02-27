@@ -1,0 +1,9 @@
+
+version: 2
+
+sources:
+  - name: food_delivery
+    schema: food_delivery_fr
+    tables:
+       - name: food_delivery
+         identifier: food_delivery
